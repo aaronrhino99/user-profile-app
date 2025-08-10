@@ -1,4 +1,23 @@
 @import "tailwindcss";
+@tailiwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom base styles */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* Custom component styles */
+@layer components {
+  .container {
+    @apply wax-w-7xl;
+  }
+}
+
+
 
 :root {
   --background: #ffffff;
